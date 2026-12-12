@@ -40,7 +40,7 @@ Commercial kitchens pay hauling fees to discard high-value organic by-products�
 > *Inspired by "Same Scene, Different Perspectives": one physical smart bin (`Bin #01`) and one cryptographic QR sticker drive completely different workflows depending on who scans or views it.*
 
 <p align="center">
-  <img src="docs/images/one-bin-perspectives.png" alt="One Bin, Multiple Perspectives — Kitchen Manager, Bulk Buyer, and Driver" width="100%" />
+  <img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM (1).jpeg" alt="One Bin, Multiple Perspectives — Kitchen Manager, Bulk Buyer, and Driver" width="100%" />
 </p>
 
 <details>
