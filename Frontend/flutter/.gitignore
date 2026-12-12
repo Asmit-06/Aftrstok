@@ -1,0 +1,39 @@
+# Flutter/Dart generated files
+.dart_tool/
+.packages
+.pub/
+build/
+coverage/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Flutter plugin symlinks and ephemeral platform files
+**/Flutter/ephemeral/
+**/Generated.xcconfig
+**/flutter_export_environment.sh
+
+# Android generated/local files
+**/android/local.properties
+**/android/gradle-wrapper.jar
+**/android/.gradle/
+**/android/captures/
+**/android/.cxx/
+**/android/**/GeneratedPluginRegistrant.java
+
+# iOS generated/local files
+**/ios/Flutter/.last_build_id
+**/ios/Runner/GeneratedPluginRegistrant.*
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Flutter/ephemeral/
+
+# macOS generated files
+**/macos/Flutter/GeneratedPluginRegistrant.swift
+**/macos/Flutter/ephemeral/
+
+# IDE and OS files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

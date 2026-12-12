@@ -1,0 +1,29 @@
+name: loopkitchen_frontend
+description: LoopKitchen Flutter Web frontend for verified circular supply.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.8.1
+  http: ^1.2.2
+  web_socket_channel: ^3.0.1
+  image_picker: ^1.1.2
+  qr_flutter: ^4.1.0
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  uuid: ^4.5.1
+  intl: ^0.20.0
+  material_ui: ^1.13.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,44 @@
+{
+  "citrus_clean": {
+    "sample_id": "citrus_clean",
+    "filename": "citrus_clean.jpg",
+    "image_hash": "41430b25888a1286d95c6ccb179a577ab47860a2ffc0f2ad21345fe1d51b02a5",
+    "detected_category": "CITRUS_PEEL",
+    "purity_score": "98.40",
+    "contaminants": [],
+    "grade": "COSMETIC_GRADE_A",
+    "fix_hint": null
+  },
+  "citrus_contaminated": {
+    "sample_id": "citrus_contaminated",
+    "filename": "citrus_contaminated.jpg",
+    "image_hash": "833e6d608a2881bb3fe160129edf907a476f67d976122938333201930fdcf1d5",
+    "detected_category": "CITRUS_PEEL",
+    "purity_score": "81.00",
+    "contaminants": [
+      "plastic_wrapper"
+    ],
+    "grade": null,
+    "fix_hint": "Remove visible plastic wrapper and rescan."
+  },
+  "coffee_clean": {
+    "sample_id": "coffee_clean",
+    "filename": "coffee_clean.jpg",
+    "image_hash": "dc724fc574575889437007c8012b57844216a5679290e574046f2f311fd5ce75",
+    "detected_category": "COFFEE_GROUNDS",
+    "purity_score": "97.60",
+    "contaminants": [],
+    "grade": "AGRI_GRADE_A",
+    "fix_hint": null
+  },
+  "oil_clean": {
+    "sample_id": "oil_clean",
+    "filename": "oil_clean.jpg",
+    "image_hash": "bcda1d6ebb750cbda973d03e8dfd6f797141616494989e450342c194b6dfd50c",
+    "detected_category": "USED_OIL",
+    "purity_score": "98.90",
+    "contaminants": [],
+    "grade": "BIODIESEL_GRADE_A",
+    "fix_hint": null
+  }
+}
