@@ -512,7 +512,7 @@ A huge shoutout to the engineers and builders who brought **AFTRSTOK** to life:
 <br/>💻 Contributor
 </td>
 
-<td align="center" width="180">
+<td align="center " width="180">
 <a href="https://github.com/shashankmeaw">
 <img src="https://github.com/shashankmeaw.png" width="100" height="100" alt="shashankmeaw"/>
 <br/><b>Shashank Parmar</b>
