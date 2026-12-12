@@ -17,7 +17,7 @@
 
 <br/>
 
-<img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM.jpeg" alt="LoopKitchen End-to-End Circular Supply Platform" width="100%" />
+<img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM (2).jpeg" alt="LoopKitchen End-to-End Circular Supply Platform" width="100%" />
 
 </div>
 
