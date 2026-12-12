@@ -190,7 +190,7 @@ stateDiagram-v2
 ## 🛡️ AI Purity Gatekeeper & Hash-Chained Ledger
 
 <p align="center">
-  <img src="docs/images/purity-gatekeeper-pipeline.png" alt="AI Purity Gatekeeper and SHA-256 Hash-Chained Ledger Pipeline" width="100%" />
+  <img src="docs/images/WhatsApp Image 2026-12-12 at 1.33.17 PM.jpeg" alt="AI Purity Gatekeeper and SHA-256 Hash-Chained Ledger Pipeline" width="100%" />
 </p>
 
 ### Built-in Demo Sample Inputs ([`manifest.json`](backend/app/assets/samples/manifest.json))
