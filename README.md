@@ -474,7 +474,7 @@ loopkitchen/
 
 ## 👥 Core Contributors
 
-A huge shoutout to the engineers and builders who brought **AFTRSToK** to life:
+A huge shoutout to the engineers and builders who brought **AFTRSTOK** to life:
 
 <div align="center">
 
@@ -483,7 +483,7 @@ A huge shoutout to the engineers and builders who brought **AFTRSToK** to life:
 <td align="center" width="180">
 <a href="https://github.com/Asmit-06">
 <img src="https://github.com/Asmit-06.png" width="100" height="100" alt="Asmit-06"/>
-<br/><b>Asmit-06</b>
+<br/><b>Asmit Chhotaray</b>
 </a>
 <br/>💻 Contributor
 </td>
@@ -491,7 +491,7 @@ A huge shoutout to the engineers and builders who brought **AFTRSToK** to life:
 <td align="center" width="180">
 <a href="https://github.com/AmitxCode07">
 <img src="https://github.com/AmitxCode07.png" width="100" height="100" alt="AmitxCode07"/>
-<br/><b>AmitxCode07</b>
+<br/><b>Amit Kumar Jena</b>
 </a>
 <br/>💻 Contributor
 </td>
@@ -499,7 +499,7 @@ A huge shoutout to the engineers and builders who brought **AFTRSToK** to life:
 <td align="center" width="180">
 <a href="https://github.com/ritupragnyabal">
 <img src="https://github.com/ritupragnyabal.png" width="100" height="100" alt="ritupragnyabal"/>
-<br/><b>ritupragnyabal</b>
+<br/><b>Ritupragnya Bal</b>
 </a>
 <br/>💻 Contributor
 </td>
@@ -507,7 +507,7 @@ A huge shoutout to the engineers and builders who brought **AFTRSToK** to life:
 <td align="center" width="180">
 <a href="https://github.com/SWAPnajitMohapatra1307">
 <img src="https://github.com/SWAPnajitMohapatra1307.png" width="100" height="100" alt="SWAPnajitMohapatra1307"/>
-<br/><b>SWAPnajitMohapatra1307</b>
+<br/><b>Swapnajit Mohapatra</b>
 </a>
 <br/>💻 Contributor
 </td>
@@ -515,7 +515,7 @@ A huge shoutout to the engineers and builders who brought **AFTRSToK** to life:
 <td align="center" width="180">
 <a href="https://github.com/shashankmeaw">
 <img src="https://github.com/shashankmeaw.png" width="100" height="100" alt="shashankmeaw"/>
-<br/><b>shashankmeaw</b>
+<br/><b>Shashank Parmar</b>
 </a>
 <br/>💻 Contributor
 </td>
@@ -528,10 +528,10 @@ A huge shoutout to the engineers and builders who brought **AFTRSToK** to life:
 
 | Contributor | GitHub Handle | Profile Link |
 |:---|:---|:---|
-| **Asmit** | `@Asmit-06` | [github.com/Asmit-06](https://github.com/Asmit-06) |
-| **Amit** | `@AmitxCode07` | [github.com/AmitxCode07](https://github.com/AmitxCode07) |
+| **Asmit Chhotaray** | `@Asmit-06` | [github.com/Asmit-06](https://github.com/Asmit-06) |
+| **Amit Kumar Jena** | `@AmitxCode07` | [github.com/AmitxCode07](https://github.com/AmitxCode07) |
 | **Ritupragnya Bal** | `@ritupragnyabal` | [github.com/ritupragnyabal](https://github.com/ritupragnyabal) |
 | **Swapnajit Mohapatra** | `@SWAPnajitMohapatra1307` | [github.com/SWAPnajitMohapatra1307](https://github.com/SWAPnajitMohapatra1307) |
-| **Shashank Meaw** | `@shashankmeaw` | [github.com/shashankmeaw](https://github.com/shashankmeaw) |
+| **Shashank Parmar** | `@shashankmeaw` | [github.com/shashankmeaw](https://github.com/shashankmeaw) |
 
 ---
