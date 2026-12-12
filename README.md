@@ -1,6 +1,6 @@
 <div align="center">
 
-# ♻️ LoopKitchen
+# ♻️ AftrStok
 
 ### *Turning inedible commercial kitchen waste into verified, bulk-grade industrial raw material.*
 
